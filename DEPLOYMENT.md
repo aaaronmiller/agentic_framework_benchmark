@@ -249,7 +249,7 @@ sudo certbot --nginx -d yourdomain.com -d www.yourdomain.com -d api.yourdomain.c
 
 ```env
 # Database (required)
-DATABASE_URL=postgresql://user:password@host:5432/afbs
+DATABASE_URL=postgresql://example_user:EXAMPLE_FAKE_DB_PASSWORD@host:5432/afbs
 
 # GitHub (required for data collection)
 GITHUB_TOKEN=ghp_xxxxxxxxxxxxx

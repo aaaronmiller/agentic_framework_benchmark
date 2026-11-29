@@ -140,7 +140,7 @@ cp .env.example .env
 
 ```bash
 # Required
-DATABASE_URL=postgresql://user:password@localhost:5432/afbs
+DATABASE_URL=postgresql://example_user:EXAMPLE_FAKE_DB_PASSWORD@localhost:5432/afbs
 
 # Optional but recommended
 GITHUB_TOKEN=ghp_your_token_here
@@ -279,7 +279,7 @@ Set up cron jobs or use a task scheduler:
 2. Verify connection string in `.env`
 3. Test connection:
    ```bash
-   psql "postgresql://user:password@localhost:5432/afbs"
+   psql "postgresql://example_user:EXAMPLE_FAKE_DB_PASSWORD@localhost:5432/afbs"
    ```
 
 ### Migration Errors
