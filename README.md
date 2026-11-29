@@ -203,7 +203,7 @@ npm run db:seed
 
 Required for production:
 ```env
-DATABASE_URL=postgresql://user:pass@host:5432/afbs
+DATABASE_URL=postgresql://example_user:EXAMPLE_FAKE_DB_PASSWORD@host:5432/afbs
 GITHUB_TOKEN=your_github_token
 API_PORT=3000
 NODE_ENV=production
